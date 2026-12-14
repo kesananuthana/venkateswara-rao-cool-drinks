@@ -1,0 +1,6 @@
+{
+  "name": "Venkateswara Rao Cool Drinks",
+  "description": "Discover Venkateswara Rao Cool Drinks. Explore our special Red Sugandha, lemon soda, refreshing beverages, and Sugandha bottles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
